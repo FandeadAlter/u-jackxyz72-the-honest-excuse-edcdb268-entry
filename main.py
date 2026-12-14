@@ -8,9 +8,9 @@ printing it too keeps `python3 main.py` showing exactly the entry.
 import os
 
 LINE = (
-    "Sorry, I drafted this apology on Wednesday, sat through meetings "
-    "about the report on Thursday, and by Friday had done everything "
-    "around it except the report itself."
+    "Sorry, I drafted this apology on Wednesday, sat through Thursday's "
+    "meetings about the report, renamed the file three times on Friday, "
+    "and somehow did everything except the report."
 )
 
 
