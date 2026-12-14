@@ -66,3 +66,17 @@ A. It keeps B's recognisable week, adds a confession slightly too honest
 to be safe (the apology predates the deadline), lands the twist in the
 final clause, and a boss who called Thursday's meetings can laugh and
 accept it. One line, well under the 280-character gate.
+
+## Revision
+
+The original landing — "had done everything around it except the report
+itself" — was generic: it asserted procrastination without showing any.
+Revised to a concrete, recognisable act borrowed from runner-up B
+(renaming the file three times), tightened the Wed/Thu/Fri cadence, and
+dropped "itself" for a flatter landing:
+
+> Sorry, I drafted this apology on Wednesday, sat through Thursday's
+> meetings about the report, renamed the file three times on Friday, and
+> somehow did everything except the report.
+
+187 characters, one line, within the 1–280 gate.
