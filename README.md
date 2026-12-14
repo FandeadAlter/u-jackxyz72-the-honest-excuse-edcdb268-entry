@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/FandeadAlter/u-jackxyz72-the-honest-excuse-edcdb268-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 [![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/FandeadAlter/u-jackxyz72-the-honest-excuse-edcdb268-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 
-A one-line excuse that confesses to drafting the apology and attending the meetings while doing everything around the report except the report itself.
+A one-line excuse confessing the apology was drafted Wednesday, the file renamed three times Friday, and everything done except the report.
 
 ## Run it
 
